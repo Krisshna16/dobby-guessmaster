@@ -1,6 +1,6 @@
 # 🧙‍♂️ Dobby the Guessing Master
 
-An intelligent Akinator-style guessing game powered by AI that can guess what you're thinking of by asking strategic questions. Built with Next.js, TypeScript, and the Dobby AI model.
+An intelligent Akinator-style guessing game powered by Dobby AI that can guess what you're thinking of by asking strategic questions. Built with Next.js, TypeScript, and the Dobby AI model.
 
 ![Dobby Guessing Master](./public/Dobby.png)
 
@@ -128,9 +128,9 @@ dobby-guessmaster/
 
 ### International Artist Recognition
 The system is specifically designed to identify artists from various cultures:
-- **Indian Musicians**: Arijit Singh, Shreya Ghoshal, A.R. Rahman, Lata Mangeshkar
-- **K-pop Artists**: BTS, BLACKPINK, PSY, IU
-- **Western Artists**: Taylor Swift, Ed Sheeran, Adele, Bruno Mars
+- **Indian Musicians**: Arijit Singh, Shreya Ghoshal, A.R. Rahman, Lata Mangeshkar,etc.
+- **K-pop Artists**: BTS, BLACKPINK, PSY, IU, etc.
+- **Western Artists**: Taylor Swift, Ed Sheeran, Adele, Bruno Mars, etc.
 
 ### Pattern Detection Examples
 - **Non-Western Musician**: Real person + Musician + Non-English market + Philanthropic
@@ -197,15 +197,6 @@ The app can be deployed on any platform that supports Next.js:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License.
-
-## 🙏 Acknowledgments
-
-- Fireworks AI for providing the Dobby AI model
-- Next.js team for the amazing framework
-- The original Akinator game for inspiration
 
 ## 📞 Support
 
@@ -213,7 +204,8 @@ If you encounter any issues or have questions:
 1. Check the troubleshooting section above
 2. Open an issue on GitHub
 3. Review the code comments for implementation details
+4. Contact me on discord @krishna16
 
 ---
 
-**Made with ❤️ and a touch of magic** ✨
+**Made by Krishna16❤️ and a touch of magic** ✨
